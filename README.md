@@ -70,3 +70,15 @@ test/setup.js
 ## Pruebas (Jasmine + Karma)
 
 Archivos `*.spec.js(x)` junto al código: `api`, `utils`, `data/db`, `CardProducto`, `Header`, `Acceso` y `Carrito`. Se ejecutan con `npm test`.
+
+## Documentación
+
+Los documentos del proyecto están en la carpeta `docs/`:
+
+| Documento | Archivo |
+|---|---|
+| Especificación de requisitos (ERS, IEEE 830) | [docs/ERS.docx](docs/ERS.docx) |
+| Manual de usuario (Anexo 4) | [docs/manual-usuario.docx](docs/manual-usuario.docx) |
+| Cobertura del testing (frontend y backend) | [docs/cobertura-testing.docx](docs/cobertura-testing.docx) |
+
+La documentación de las APIs (Anexo 3), el documento de integración (Anexo 2) y las pruebas de endpoints en Swagger están en el [repositorio del backend](https://github.com/GabFloresLuna/poketienda-backend#documentación).
